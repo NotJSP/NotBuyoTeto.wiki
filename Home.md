@@ -1,2 +1,2 @@
-### NotTetrin++のWikiへようこそ！
+### NotBuyoTetoのWikiへようこそ！
 ---
